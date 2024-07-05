@@ -13,6 +13,18 @@ Wellcome!!!
 * [[encrypt|cencrypt]]
 * [[decrypt|cdecrypt]]
 
+
+// TODO will make the docs soon
 ### storage endpoints
 * [[download|sdownload]]
 * [[upload|supload]]
+
+
+### AI endpoints
+* [[generate|agenerate]]
+
+### function endpoints
+* [[activate|factivate]]
+* [[deactivate|fdeactivate]]
+* [[upload|fupload]]
+* [[download|fdownload]]
