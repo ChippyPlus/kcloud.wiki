@@ -12,8 +12,8 @@ This end point adds to numbers, `arg1` and `arg2` together and returns them in a
     "arg1": <number>,
     "arg2": <number>
 ```
-`arg1`: The first number (can be a Int or Double)  
-`arg2`: The second number (can be Int or Double)
+`arg1`: The addend(first number) (can be a Int or Double)  
+`arg2`: The other addend(second number) (can be Int or Double)
 
 ## Response:
 * On success (200): The sum of `arg1` and `arg2` will be returned   
