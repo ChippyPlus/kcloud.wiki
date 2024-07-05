@@ -23,5 +23,63 @@ This endpoint encrypts a message using a provided key and algorithm.
 
 ## Examples:
 
-### //TODO
+### Request | Successful Encryption
+```
+POST /crypt/encrypt/aes HTTP/1.1
+Authorization: Basic <base64_encoded_credentials>
+Content-Type: application/json
+
+{
+  "key": "123,45,67,89,...", // Replace with your actual key!
+  "message": "This is a secret message!"
+}
+```
+
+### Response | Successful Encryption
+```
+HTTP/1.1 200 OK
+Content-Type: text/plain
+
+-12,78,102,-34,...
+```
+
+### Request | Unsupported Algorithm
+```
+POST /crypt/encrypt/RANDOM_ALGORITHM HTTP/1.1
+Authorization: Basic <base64_encoded_credentials>
+Content-Type: application/json
+
+{
+  "key": "123,45,67,89,...", // Replace with your actual key!
+  "message": "This is a secret message!"
+}
+```
+
+### Response | Unsupported Algorithm
+```
+HTTP/1.1 404 Not Found
+Content-Type: text/plain
+
+algorithmUnknown
+```
+
+### Request | Invalid Key or Message Format 
+```
+POST /crypt/encrypt/aes HTTP/1.1
+Authorization: Basic <base64_encoded_credentials>
+Content-Type: application/json
+
+{
+  "key": "invalid_key_format", // This happens if you edit or tamper with the key
+  "message": "This is a secret message!"
+}
+```
+
+### Response | Invalid Key or Message Format 
+```
+HTTP/1.1 400 Bad Request
+Content-Type: text/plain
+
+BadPadding
+```
 
