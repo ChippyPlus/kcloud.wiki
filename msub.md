@@ -15,7 +15,7 @@ This end point subtract to numbers, `arg2` from `arg1` and returns it in the bod
 `arg2`: The subtrahend(second number) (can be Int or Double)
 
 ## Response:
-* On success (200): The sum of `arg1` and `arg2` will be returned   
+* On success (200): The difference of `arg1` and `arg2` will be returned   
 Keep in mind. If the answer is a whole number (11.0) the sever will attempt to round down to a Int. Else the answer will always be a Double 
 * On errors: An HTTP status code and message:
   * `400 BadRequest`: Missing an argument (`arg1` or `arg2`) or invalid number format eg "11"
@@ -25,7 +25,7 @@ Keep in mind. If the answer is a whole number (11.0) the sever will attempt to r
 
 ### Request | If answer can be rounded to a Int
 ```
-POST /math/subHTTP/1.1
+POST /math/sub HTTP/1.1
 Authorization: Basic <base64_encoded_credentials>
 Content-Type: application/json
 
@@ -47,7 +47,7 @@ Content-Type: application/json
 
 ### Request | If answer can not be rounded to a Int
 ```
-POST /math/add HTTP/1.1
+POST /math/sub HTTP/1.1
 Authorization: Basic <base64_encoded_credentials>
 Content-Type: text/plain; charset=UTF-8
 
@@ -68,7 +68,7 @@ Content-Type: text/plain; charset=UTF-8
 
 ### Request | Missing an argument
 ```
-POST /math/add HTTP/1.1
+POST /math/sub HTTP/1.1
 Authorization: Basic <base64_encoded_credentials>
 Content-Type: application/json
 
@@ -91,7 +91,7 @@ arg2 // This is the missing argument
 
 ### Request | Bad format
 ```
-POST /math/add HTTP/1.1
+POST /math/sub HTTP/1.1
 Authorization: Basic <base64_encoded_credentials>
 Content-Type: application/json
 
