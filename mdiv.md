@@ -15,7 +15,7 @@ This end point divide to numbers, `arg2` by `arg1` and returns it in the body
 `arg2`: The divisor(second number) (can be Int or Double)
 
 ## Response:
-* On success (200): The difference of `arg1` and `arg2` will be returned   
+* On success (200): The quotient of `arg1` and `arg2` will be returned   
 Keep in mind. If the answer is a whole number (11.0) the sever will attempt to round down to a Int. Else the answer will always be a Double 
 * On errors: An HTTP status code and message:
   * `400 BadRequest`: Missing an argument (`arg1` or `arg2`) or invalid number format eg "11"
