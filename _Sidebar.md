@@ -7,12 +7,11 @@ Wellcome!!!
 * [[div|mdiv]]
 * [[pow|mpow]]
 * [[mod|mmod]]
-* [[eva|meva]]
 
 ### crypt endpoints
-* [[rsa|crsa]]
-* [[fernet|cfernet]]
-* [[passcode|cpasscode]]
+* [[generatekey|cgeneratekey]]
+* [[encrypt|cencrypt]]
+* [[decrypt|cdecrypt]]
 
 ### storage endpoints
 * [[download|sdownload]]
