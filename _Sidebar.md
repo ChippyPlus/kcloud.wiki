@@ -1,4 +1,5 @@
 Wellcome!!! 
+[[home|home]]
 
 ### math endpoints
 * [[add|madd]]
