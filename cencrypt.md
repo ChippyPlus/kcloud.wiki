@@ -10,8 +10,8 @@ This endpoint encrypts a message using a provided key and algorithm.
 ## Request Body:
 ```json
 {
-  "key": "<comma-separated string representing the secret key>",  
-  "message": "<message to be encrypted>"                       
+  "key": <comma-separated string representing the secret key>,
+  "message": <message to be encrypted>
 }
 ```
 
