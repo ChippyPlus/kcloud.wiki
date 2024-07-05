@@ -40,7 +40,7 @@ GET /crypt/generatekey/RANDOM_ALGORITHM HTTP/1.1
 Authorization: Basic <base64_encoded_credentials>
 ```
 
-### RESPONSE | If algorithm is unsupported
+### Response | If algorithm is unsupported
 ```
 HTTP/1.1 404 Not Found // cause the server could not find the requested algorithm
 Content-Type text/plain; charset=UTF-8
