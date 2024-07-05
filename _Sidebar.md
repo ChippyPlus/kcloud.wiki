@@ -1,7 +1,7 @@
 Wellcome!!! 
 
 ### math endpoints
-* [[add|maddendpoint]]
+* [[add|madd]]
 * [[sub|msub]]
 * [[mul|mmul]]
 * [[div|mdiv]]
