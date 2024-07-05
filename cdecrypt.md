@@ -9,10 +9,10 @@ This endpoint decrypts a message using a provided key and algorithm.
 * {algorithm} (required): This is the algorithm used for decryption. Currently only "aes" is supported
 
 ## Request Body:
-```
+```json
 {
- "key": <comma_separated_string_representing_the_secret_key>,  
- "message": <"comma-separated string representing the encrypted message">            
+  "key": <comma-separated string representing the secret key>,  
+  "message": <comma-separated string representing the encrypted message>
 }
 ```
 
