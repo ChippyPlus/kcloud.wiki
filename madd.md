@@ -25,7 +25,7 @@ Keep in mind. If the answer is a whole number (11.0) the sever will attempt to r
 ## Examples
 
 ### Request | If answer can be rounded to a Int
-```
+```kt
 POST /math/add HTTP/1.1
 Authorization: Basic <base64_encoded_credentials>
 Content-Type: application/json
@@ -39,7 +39,7 @@ Content-Type: application/json
 
 ### Response | If answer can be rounded to a Int
 
-```
+```kt
 HTTP/1.1 200 OK
 Content-Type: application/json
 
@@ -47,7 +47,7 @@ Content-Type: application/json
 ```
 
 ### Request | If answer can not be rounded to a Int
-```
+```kt
 POST /math/add HTTP/1.1
 Authorization: Basic <base64_encoded_credentials>
 Content-Type: text/plain; charset=UTF-8
@@ -60,7 +60,7 @@ Content-Type: text/plain; charset=UTF-8
 ```
 
 ### Response | If answer can not be rounded to a Int
-```
+```kt
 HTTP/1.1 200 OK
 Content-Type: text/plain; charset=UTF-8
 
@@ -68,7 +68,7 @@ Content-Type: text/plain; charset=UTF-8
 ```
 
 ### Request | Missing an argument
-```
+```kt
 POST /math/add HTTP/1.1
 Authorization: Basic <base64_encoded_credentials>
 Content-Type: application/json
@@ -82,7 +82,7 @@ Content-Type: application/json
 
 ### Response | Missing an argument
 
-```
+```kt
 HTTP/1.1 400 Bad Request
 Content-Type: text/plain; charset=UTF-8
 
@@ -91,7 +91,7 @@ arg2 // This is the missing argument
 
 
 ### Request | Bad format
-```
+```kt
 POST /math/add HTTP/1.1
 Authorization: Basic <base64_encoded_credentials>
 Content-Type: application/json
@@ -105,7 +105,7 @@ Content-Type: application/json
 
 ### Response | Missing an argument
 
-```
+```kt
 HTTP/1.1 400 Bad Request
 Content-Type: text/plain; charset=UTF-8
 
