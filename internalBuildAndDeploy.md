@@ -34,3 +34,6 @@ java -jar build/libs/fat.jar
 ```
 
 And your done!!!
+
+One your done you can start configuration!!!
+Right over here -> [[for server config|internalserverconfig]]
