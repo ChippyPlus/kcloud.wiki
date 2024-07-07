@@ -8,12 +8,15 @@
 |FUC| Access to function endpoints| /functions|
 |FUU| Access to function uploading| /functions/upload|
 |FUD| Access to function downloading| /functions/download|
+|FUA| Access to everything for functions| /functions/* |
 |STO| Access to storage endpoint | /storage |
 |STU| Access to storage upload | /storage/upload|
 |STD| Access to storage download | /storage/download|
+|STA|Access to everything for storage| /storage/* |
 |CRK| Access to encryption key creation | /crypt/generatekey/*
 |CRE| Access to encrypting data from a key | /crypt/encrypt/*
 |CRD| Access to decrypting data from a key | /crypt/decrypt/*
+|CRA|Access to everything for crypt| /crypt/* |
 |GEU| A generic upload for all endpoints | /*/upload
 |GED| A generic download for all endpoints | /*/download
 |ALL| Access to everything of all endpoints | *
