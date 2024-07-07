@@ -6,7 +6,7 @@
 ### Prerequisites:
 You will need the following packages and tools for the install.
 * openJDK 11 or later (look for the "11.0.2 (build 11.0.2+9)" on https://jdk.java.net/archive/ and download for your platform)
-If your on linux() you can also do a ` sudo apt install openjdk-17-jdk-headless`
+If your on linux(debian based) you can also do a ` sudo apt install openjdk-17-jdk-headless`
  
 ### Run the server! 
 1) Confirm you have java
