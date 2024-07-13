@@ -8,6 +8,8 @@
 |FUC| Access to function endpoints| /functions|
 |FUU| Access to function uploading| /functions/upload|
 |FUD| Access to function downloading| /functions/download|
+|FAC| Access to function activating | /function/activate
+|FDA| Access to function activating | /function/deactivate
 |FUA| Access to everything for functions| /functions/* |
 |STO| Access to storage endpoint | /storage |
 |STU| Access to storage upload | /storage/upload|
