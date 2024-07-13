@@ -21,5 +21,11 @@
 |CRA|Access to everything for crypt| /crypt/* |
 |GEU| A generic upload for all endpoints | /*/upload
 |GED| A generic download for all endpoints | /*/download
+|TGC| Access to the current uptime | /time/get
+|TRE| Access to reset the current uptime to zero | /time/reset
+|TIR| Access to increment the current uptime | /time/increment
+|TDR| Access to decrement the current uptime | /time/decrement
+|TSE| Access to set a new current uptime | /time/set
+|TAC| Access to all the time endpoints | /time/*
 |ALL| Access to everything of all endpoints | *
 
